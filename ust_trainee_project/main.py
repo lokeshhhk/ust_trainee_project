@@ -7,6 +7,13 @@ def get_batch_info():
         "start_date": "2026-12-01"
     }
 
+def get_summary():
+    """Return the training summary."""
+    return {
+        "batch_name": "UST Python Training",
+        "trainee_count": 30,
+        "status": "Active"
+    }
 
 def main():
     batch_info = get_batch_info()
