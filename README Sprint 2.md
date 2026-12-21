@@ -68,8 +68,6 @@ The application uses a modular Flask structure with service and schema layers, a
 
 Base URL for local development: `http://127.0.0.1:5000`.
 
-The endpoints below are taken from the application's route definitions.
-
 ## API Reference
 
 ### 1. Health Checks
@@ -133,6 +131,4 @@ Base path: `/api/v1/forecast`
 | GET | `/api/v1/forecast/{ward}/72-hours` | Forecasts occupied beds for the next 72 hours. | `200 OK` |
 | GET | `/api/v1/forecast/{ward}/additional-beds` | Estimates additional beds needed for a ward. | `200 OK` |
 
-## Project Structure
 
-The application is organized into separate areas for routes, services, schemas, models, and database extensions. The exact filenames may vary as the project evolves.
